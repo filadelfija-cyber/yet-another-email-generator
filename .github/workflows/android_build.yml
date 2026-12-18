@@ -36,10 +36,10 @@ jobs:
           ${{ runner.os }}-gradle-
           
     - name: Build Debug APK
-      run: ./gradlew assembleDebug --stacktrace
+      run: bash ./gradlew assembleDebug --stacktrace
       
     - name: Build Release APK
-      run: ./gradlew assembleRelease --stacktrace
+      run: bash ./gradlew assembleRelease --stacktrace
       
     - name: Upload Debug APK
       uses: actions/upload-artifact@v7
